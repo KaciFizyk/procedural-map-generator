@@ -51,7 +51,6 @@ dłużej, bo Numba kompiluje wtedy kod.
 
 Po najechaniu kursorem na dowolną opcję pojawia się jej krótki opis.
 
-
 ## Pliki
 
 | Plik | Opis |
