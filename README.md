@@ -39,8 +39,7 @@ Pokazuje, co filtry robią w dziedzinie częstotliwości:
 
 ## Uruchomienie
 
-Potrzebny jest Python 3 z biblioteką Tkinter. Program powstał i był testowany
-na Windowsie z Pythonem 3.12.
+Potrzebny jest Python 3 z biblioteką Tkinter.
 
 ```
 pip install -r requirements.txt
@@ -52,19 +51,6 @@ dłużej, bo Numba kompiluje wtedy kod.
 
 Po najechaniu kursorem na dowolną opcję pojawia się jej krótki opis.
 
-## Jak działa erozja
-
-Każdy krok liczony jest na siatce 512 × 256:
-
-1. Dla każdego pola wyznaczany jest kierunek spływu wody. Zagłębienia wypełniają się,
-   aż woda się przeleje (*priority-flood*, Barnes i in. 2014).
-2. Sumowana jest zlewnia `A`, czyli powierzchnia, z której woda spływa do danego pola.
-3. Teren obniża się w tempie proporcjonalnym do `sqrt(A) * spadek` (*stream power law*),
-   liczonym schematem niejawnym (Braun i Willett 2013).
-4. Zbocza są wygładzane przez dyfuzję.
-
-Model zakłada wszędzie jednakowy deszcz i jednakowo twardą skałę, a zmyty materiał
-znika, zamiast się osadzać.
 
 ## Pliki
 
