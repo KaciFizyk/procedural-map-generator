@@ -1,0 +1,8 @@
+__pycache__/
+.vscode/
+.idea/
+
+# maps and settings exported from the app
+/mapa_*.png
+/mapa_*.json
+/wysokosci_*.png
